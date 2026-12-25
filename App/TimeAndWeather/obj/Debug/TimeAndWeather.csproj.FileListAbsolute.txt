@@ -1,0 +1,15 @@
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\bin\Debug\TimeAndWeather.exe.config
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\bin\Debug\TimeAndWeather.exe
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\bin\Debug\TimeAndWeather.pdb
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\obj\Debug\TimeAndWeather.csproj.AssemblyReference.cache
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\obj\Debug\TimeAndWeather.Form1.resources
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\obj\Debug\TimeAndWeather.Properties.Resources.resources
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\obj\Debug\TimeAndWeather.csproj.GenerateResource.cache
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\obj\Debug\TimeAndWeather.csproj.CoreCompileInputs.cache
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\obj\Debug\TimeAndWeather.exe
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\obj\Debug\TimeAndWeather.pdb
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\bin\Debug\Newtonsoft.Json.dll
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\bin\Debug\Newtonsoft.Json.xml
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\obj\Debug\TimeAndWeather.Settings.resources
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\obj\Debug\TimeAndWeather.TimeAndWeather.resources
+C:\Users\iuri\source\repos\TimeAndWeather\TimeAndWeather\obj\Debug\TimeAndWeather.csproj.CopyComplete
