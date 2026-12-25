@@ -1,0 +1,13 @@
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\GetWeatherData_netFramework.exe.config
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\GetWeatherData_netFramework.exe
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\GetWeatherData_netFramework.pdb
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\Newtonsoft.Json.dll
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\Newtonsoft.Json.xml
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\obj\Debug\GetWeatherData_netFramework.csproj.AssemblyReference.cache
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\obj\Debug\GetWeatherData_netFramework.csproj.CoreCompileInputs.cache
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\obj\Debug\GetWeatherData_netFramework.csproj.CopyComplete
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\obj\Debug\GetWeatherData_netFramework.exe
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\obj\Debug\GetWeatherData_netFramework.pdb
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\Scripts\JavaScript1.js
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\Templates\TemplatePage1.html
+C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\Templates\TemplatePage2.html
