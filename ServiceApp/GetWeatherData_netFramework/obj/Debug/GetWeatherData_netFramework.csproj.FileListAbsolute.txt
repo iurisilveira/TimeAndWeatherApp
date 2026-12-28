@@ -11,3 +11,16 @@ C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramewo
 C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\Scripts\JavaScript1.js
 C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\Templates\TemplatePage1.html
 C:\Users\iuri\source\repos\GetWeatherData_netFramework\GetWeatherData_netFramework\bin\Debug\Templates\TemplatePage2.html
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\bin\Debug\Scripts\JavaScript1.js
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\bin\Debug\Templates\TemplatePage1.html
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\bin\Debug\Templates\TemplatePage2.html
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\bin\Debug\GetWeatherData_netFramework.exe.config
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\bin\Debug\GetWeatherData_netFramework.exe
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\bin\Debug\GetWeatherData_netFramework.pdb
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\bin\Debug\Newtonsoft.Json.dll
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\bin\Debug\Newtonsoft.Json.xml
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\obj\Debug\GetWeatherData_netFramework.csproj.AssemblyReference.cache
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\obj\Debug\GetWeatherData_netFramework.csproj.CoreCompileInputs.cache
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\obj\Debug\GetWeath.2A523C35.Up2Date
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\obj\Debug\GetWeatherData_netFramework.exe
+C:\Users\iuris\source\GH\TimeAndWeatherApp\ServiceApp\GetWeatherData_netFramework\obj\Debug\GetWeatherData_netFramework.pdb

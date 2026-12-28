@@ -52,7 +52,8 @@ namespace TimeAndWeather
             }
             else
             {
-                var F = new TimeAndWeather();
+                //var F = new TimeAndWeather();
+                var F = new TimeAndWeatherV2();
                 F.ShowDialog();
                 this.Close();
 

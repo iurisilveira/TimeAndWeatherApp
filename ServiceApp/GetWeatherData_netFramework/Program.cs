@@ -14,6 +14,7 @@ namespace GetWeatherData_netFramework
         private static readonly string myKey = "768a62d9100b6fead4d67f0179b56281";
         private static readonly string currentWeatherFile = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "WeatherCurrent.dta");
         private static readonly string htmlFile = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "WeatherCurrent.html");
+        public static bool verbose = false;
         static async Task Main(string[] args)
         {
             bool readFromApi = true;
@@ -33,15 +34,20 @@ namespace GetWeatherData_netFramework
                     {
                         createHtml = false;
                     }
+                    else if (item.ToLower() == "verbose")
+                    {
+                        verbose = true;
+                    }
                 }
             }
             else
             {
                 Console.WriteLine("Syntax: ");
-                Console.WriteLine("   GetWeatherData.exe {zipcode} <skipApi> <skipHtml> ");
+                Console.WriteLine("   GetWeatherData.exe {zipcode} <skipApi> <skipHtml> <verbose>");
                 Console.WriteLine("      zipcode - inform the 5 digit zip code in US ");
                 Console.WriteLine("      skipApi - if you inform this parameter the application will skip reading weather from API ");
                 Console.WriteLine("      skipHtml - if you inform this parameter the application will skip creating the Html ");
+                Console.WriteLine("      verbose - if you inform this parameter the application will display more detailed information ");
             }
 
             if (readFromApi)
@@ -66,7 +72,10 @@ namespace GetWeatherData_netFramework
             var client = new HttpClient();
             var response = await client.GetAsync(string.Format("{0}?zip={1}&appid={2}&units=imperial", siteAddress, zipCode, myKey));
             var content = await response.Content.ReadAsStringAsync();
-            Console.WriteLine(content);
+            if (verbose)
+            {
+                Console.WriteLine(content);
+            }
 
             WriteToFile(currentWeatherFile, content);
 
@@ -92,6 +101,10 @@ namespace GetWeatherData_netFramework
             using (StreamWriter sw = File.CreateText(fileName))
             {
                 sw.Write(content);
+            }
+            if (verbose)
+            {
+                Console.WriteLine(string.Format("File {0} created.", fileName));
             }
         }
 
